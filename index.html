@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRAGON GAME</title>
+</head>
+
+<body>
+    <div id="skyBackground"></div>
+
+    <div class="container">
+        <h1 id="titulo" class="text-center">DRAGON GAME</h1>
+        <hr class="text-danger">
+        <div class="row justify-content-around" id="seleccion_jugadores">
+            <div class="col-md-5" id="jugador1">
+                <input type="text" id="username_py1" class="form-control mb-3" placeholder="Nombre del jugador 1">
+                <div>
+                    <div class="row mb-3" id="seleccion_personaje1">
+                        <div class="col-3">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per01.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py1_1" title="Veguito">
+                            </button>
+
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per03.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py3_3" title="Trunks">
+                            </button>
+
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per05.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py5_5" title="Goku">
+                            </button>
+
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per06.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py6_6" title="Gohan">
+                            </button>
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per12.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py12_12" title="freezer">
+                            </button>
+                        </div>
+
+                        <div class="col-3 ">
+                            <button class="btn btn-danger rounded-circle">
+                                <img src="./public/img/seleccion/per13.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py13_13" title="bills">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" id="btn_py1" class="btn btn-danger w-100">Aceptar</button>
+
+            </div>
+
+            <div class="col-md-5" id="jugador2">
+                <input type="text" id="username_py2" class="form-control mb-3" placeholder="Nombre del jugador 2">
+                <div class="row mb-3 " id="seleccion_personaje2">
+                        <div class="col-3">
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per02.png" alt="personaje" class="img-fluid mt-1 mb-1 " 
+                                title="Veguetta" id="img_py2_2">
+                            </button>
+
+                        </div>
+
+                        <div class="col-3">
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per04.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py4_4" title="Pikoro">
+                            </button>
+
+                        </div>
+                        <div class="col-3">
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per07.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py7_7" title="Gohan">
+                            </button>
+
+                        </div>
+                        <div class="col-3">
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per08.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py8_8" title="Cell">
+                            </button>
+                        </div>
+
+                        <div class="col-3 mt-1">
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per10.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py10_10" title="krillin">
+                            </button>
+                        </div>
+
+                        <div class="col-3 mt-1" >
+                            <button class="btn btn-primary rounded-circle">
+                                <img src="./public/img/seleccion/per11.png" alt="personaje" class="img-fluid mt-1 mb-1"
+                                    id="img_py11_11" title="majinbo">
+                            </button>
+                        </div>
+
+                    </div>
+                <button type="button" id="btn_py2" class="btn btn-primary w-100">Aceptar</button>
+            </div>
+        </div>
+        <div class="row justify-content-around d-none" id="batalla">
+            <div class="col-md-5 text-center">
+                <h2 id="nombre_personaje1"></h2>
+                <p id="username1"></p>
+                <hr class="text-danger">
+
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="vida1" class="progress-bar bg-danger" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% vida</div>
+                            </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="energia1" class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% energia</div>
+                            </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="ki1" class="progress-bar bg-primary" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% ki</div>
+                            </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="sem1" class="progress-bar barra-semilla bg-warning" role="progressbar" style="width: 100%">
+                            3 restantes
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <img src="" alt="" class="img-fluid mb-3" width="50%" id="img_personaje1">
+                    <div style="display: flex; gap: 10px;">
+                        <button id="btn_atk_basico1" class="btn btn-danger">ATK Básico</button>
+                        <button id="btn_atk_especial1" class="btn btn-success">ATK Especial</button>
+                        <button id="btn_carga1" class="btn btn-primary">Carga ki</button>
+                        <button id="btn_sem1" class="btn btn-warning">Semilla del ermitaño</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-md-2 align-self-center">
+                <h2 class="text-center display-3">VS</h2>
+            </div>
+
+            <div class="col-md-5 text-center">
+                    <h2 id="nombre_personaje2"></h2>
+                    <p id="username2"></p>
+                    <hr class="text-danger">
+
+                    <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="vida2" class="progress-bar bg-danger" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% vida</div>
+                            </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="energia2" class="progress-bar bg-success" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% energia</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="ki2" class="progress-bar bg-primary" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100% ki</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="progress">
+                            <div id="sem2" class="progress-bar barra-semilla bg-warning" role="progressbar" style="width: 100%">
+                            3 restantes
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <img src="" alt="" class="img-fluid mb-3" width="50%" id="img_personaje2">
+                    <div style="display: flex; gap: 10px;">
+                        <button id="btn_atk_basico2" class="btn btn-danger">ATK Básico</button>
+                        <button id="btn_atk_especial2" class="btn btn-success">ATK Especial</button>
+                        <button id="btn_carga2" class="btn btn-primary">Carga ki</button>
+                        <button id="btn_sem2" class="btn btn-warning">Semilla del ermitaño</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="historial-victorias" class="mt-4 text-center">
+    <h3>Historial de Victorias</h3>
+    <p id="victorias-p1">Jugador 1: 0 victorias</p>
+    <p id="victorias-p2">Jugador 2: 0 victorias</p>
+</div>
+<div class="text-center mt-4 d-none">
+  <button id="btn_reiniciar" class="btn btn-secondary">Reiniciar Juego</button>
+</div>
+<div class="text-center mt-4 d-none">
+  <button id="btn_revancha" class="btn btn-dark">Revancha</button>
+</div>
+
+
+
+    <script src="./bundle.js"></script>
+    <script>
+    // Función para cambiar el fondo aleatoriamente
+    window.cambiarFondoAleatorio = function() {
+    const fondosDBZ = [
+        './public/img/fondos/fondo.png',
+        './public/img/fondos/fondo4.png',
+        './public/img/fondos/titu.png',
+        './public/img/fondos/image.png'
+    ];
+    
+    const fondoAleatorio = fondosDBZ[Math.floor(Math.random() * fondosDBZ.length)];
+    const body = document.body;
+    
+    if (body) {
+        body.style.transition = 'opacity 0.3s ease';
+        body.style.opacity = '0';
+        
+        setTimeout(() => {
+            body.style.backgroundImage = `linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('${fondoAleatorio}')`;
+            body.style.backgroundSize = 'cover';
+            body.style.backgroundPosition = 'center';
+            body.style.backgroundRepeat = 'no-repeat';
+            body.style.backgroundAttachment = 'fixed';
+            body.style.opacity = '1';
+        }, 300);
+    }
+};
+
+window.cambiarFondoAleatorio();
+
+</script>
+</body>
+
+</html>
